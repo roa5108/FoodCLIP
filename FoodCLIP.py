@@ -341,7 +341,7 @@ if __name__ == "__main__":
     train_dataset = merged_train_dataset.map(
         lambda batch: preprocess_data(batch, processor), batched=True
     )
-    val_dataset = merged_train_dataset.map(
+    val_dataset = merged_val_dataset.map(
         lambda batch: preprocess_data(batch, processor), batched=True
     )
 
